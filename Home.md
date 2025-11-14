@@ -1,0 +1,1 @@
+# Varmistaminen ja palauttaminen
