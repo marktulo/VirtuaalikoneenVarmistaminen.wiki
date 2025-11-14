@@ -16,7 +16,7 @@ Import-Module vmxtoolkit
 
 Asennuksen jälkeen ISE-editorin moduulit pitää päivittää `Refresh`painikkeella. Tämän jälkeen voi valita `vmxtoolkit`-moduulin ja tarkastella sen sisältämiä komentosovelmia (commandlet).
 
-```python
+```
 set "vm_name=osTicket-testi"
 set "vm_path=%homepath%\Documents\Virtual Machines\%vm_name%\%vm_name%.vmx"
 
