@@ -1,6 +1,6 @@
 # Virtuaalikoneiden hallinta **PowerShell**-skriptien avulla
 
-VMWare-pohjaisten virtuaalikoneiden hallintaan voi käyttää Powershell-moduulia `vmx-toolkit`. Sen tiedot selviävät [Githubista](https://github.com/bottkars/vmxtoolkit/wiki).
+VMWare-pohjaisten virtuaalikoneiden hallintaan voi käyttää Powershell-moduulia `vmx-toolkit`. Sen tiedot selviävät [Githubista](https://github.com/bottkars/vmxtoolkit).
 
 Moduuli ladataan seuraavalla komennolla:
 
